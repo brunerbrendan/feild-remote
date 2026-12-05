@@ -1,6 +1,0 @@
-# Keys and passwords never go in the repository
-.env
-*.env
-!.env.example
-node_modules/
-.DS_Store
